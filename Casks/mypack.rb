@@ -1,6 +1,6 @@
 cask "mypack" do
-  version "0.11.1"
-  sha256 "d31940f8420c5e6370d5edbeb45b8381129c7b87a11dad87d8acb1aee322104a"
+  version "0.11.2"
+  sha256 "7e0362a406c58a5c4f223dfa96b6ca4ec7f5f4074ae6b70b9292455d5b67b96e"
 
   url "https://github.com/sinhong2011/mypack/releases/download/v#{version}/mypack-#{version}.dmg"
   name "MyPack"
