@@ -1,6 +1,6 @@
 cask "triwarden" do
-  version "0.14.0"
-  sha256 "f777fdf39dc56218a2685f1b88b20f1fa51f4de3a72c4d55af9b74d5ba7dbb30"
+  version "0.14.1"
+  sha256 "104d3b55f02f7add3d7c4a356e300de77f7eb1c8c52ae059f66de2b67c48e2c2"
 
   url "https://github.com/sinhong2011/triwarden/releases/download/v#{version}/Triwarden-#{version}.dmg"
   name "Triwarden"
